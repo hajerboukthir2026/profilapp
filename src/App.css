@@ -1,38 +1,115 @@
-.App {
-  text-align: center;
-}
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700;800&display=swap');
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+* { box-sizing: border-box; margin: 0; padding: 0; }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+body {
+  font-family: 'Nunito', sans-serif;
+  background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
   min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.App {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 1.2rem;
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
 }
 
-.App-link {
-  color: #61dafb;
+.title {
+  font-family: 'Fredoka One', cursive;
+  font-size: 2rem;
+  color: #fff;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.timer {
+  font-size: 0.82rem;
+  color: #ffc850;
+  background: rgba(255,200,80,0.08);
+  border: 1px solid rgba(255,200,80,0.2);
+  padding: 0.4rem 1.2rem;
+  border-radius: 999px;
+}
+
+.btn {
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 800;
+  padding: 0.8rem 2.5rem;
+  border-radius: 14px;
+  border: 2px solid rgba(255,200,80,0.4);
+  background: transparent;
+  color: #ffc850;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 220px;
+}
+
+.btn:hover {
+  background: rgba(255,200,80,0.1);
+  border-color: #ffc850;
+  transform: translateY(-2px);
+}
+
+.card {
+  width: 100%;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 24px;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  animation: pop 0.4s cubic-bezier(0.34,1.56,0.64,1) forwards;
+  backdrop-filter: blur(10px);
+}
+
+@keyframes pop {
+  from { opacity: 0; transform: scale(0.85) translateY(20px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.cat-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+  border: 3px solid #ffc850;
+  box-shadow: 0 0 0 6px rgba(255,200,80,0.1);
+}
+
+.card h2 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 1.8rem;
+  color: #fff;
+}
+
+.infos {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.infos span {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 10px;
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  color: #aabbcc;
+}
+
+.infos strong { color: #ffc850; }
+
+.bio {
+  color: #7788aa;
+  font-size: 0.88rem;
+  line-height: 1.7;
+  text-align: center;
 }
